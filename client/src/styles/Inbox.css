@@ -1,0 +1,166 @@
+.inbox-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+}
+
+.inbox-header {
+  padding: 20px;
+  background: #f8f9fa;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.inbox-header h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #666;
+  transition: all 0.3s;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.close-btn:hover {
+  color: #333;
+  transform: scale(1.1);
+}
+
+.inbox-tabs {
+  display: flex;
+  gap: 20px;
+  padding: 15px 20px;
+  border-bottom: 2px solid #e0e0e0;
+  background: white;
+}
+
+.inbox-tab {
+  padding: 10px 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  color: #666;
+  border-bottom: 3px solid transparent;
+  transition: all 0.3s;
+  font-size: 0.95rem;
+}
+
+.inbox-tab:hover {
+  color: #4a69bd;
+}
+
+.inbox-tab.active {
+  color: #4a69bd;
+  border-bottom-color: #4a69bd;
+}
+
+.files-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 15px;
+}
+
+.file-item {
+  padding: 12px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.file-item:hover {
+  background: #f0f0f0;
+  transform: translateX(4px);
+}
+
+.file-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.file-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.file-name {
+  font-weight: 500;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 0.9rem;
+}
+
+.file-sender {
+  font-size: 0.8rem;
+  opacity: 0.7;
+  margin: 4px 0 0 0;
+}
+
+.download-link {
+  font-size: 1.2rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+
+.download-link:hover {
+  transform: scale(1.2);
+}
+
+.send-file-btn {
+  width: calc(100% - 30px);
+  padding: 12px;
+  background: #4a69bd;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  margin: 7.5px 15px;
+  transition: all 0.3s;
+  font-size: 0.9rem;
+}
+
+.send-file-btn:hover {
+  background: #3d5a9e;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(74,105,189,0.3);
+}
+
+@media (max-width: 768px) {
+  .inbox-panel {
+    width: 100%;
+  }
+
+  .files-list {
+    max-height: 300px;
+  }
+}

@@ -1,0 +1,267 @@
+.video-call-panel {
+  width: 100%;
+  height: 100%;
+  background: #1a1a2e;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.video-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: #000;
+}
+
+.remote-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.local-video {
+  position: absolute;
+  bottom: 100px;
+  right: 20px;
+  width: 180px;
+  height: 140px;
+  border-radius: 12px;
+  border: 3px solid white;
+  object-fit: cover;
+  z-index: 10;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.local-video.video-off {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.call-info-overlay {
+  position: absolute;
+  top: 30px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: white;
+  text-shadow: 0 0 10px rgba(0,0,0,0.5);
+  z-index: 10;
+}
+
+.caller-name {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.call-timer {
+  font-size: 1rem;
+  opacity: 0.9;
+  margin-top: 10px;
+}
+
+.call-controls {
+  position: absolute;
+  bottom: 40px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  z-index: 10;
+}
+
+.control-btn {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.control-btn:hover {
+  transform: scale(1.1);
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.control-btn.active {
+  background: #dc3545;
+}
+
+.end-call-btn {
+  background: #dc3545;
+}
+
+.end-call-btn:hover {
+  background: #c82333;
+}
+
+.incoming-call {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.incoming-card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  max-width: 400px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+
+.caller-avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  object-fit: cover;
+}
+
+.incoming-card h2 {
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.call-type {
+  font-size: 0.9rem;
+  color: #666;
+  margin: 5px 0;
+}
+
+.call-text {
+  font-size: 1rem;
+  color: #999;
+  margin: 10px 0 30px 0;
+}
+
+.call-actions {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.btn-accept,
+.btn-reject {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: 600;
+}
+
+.btn-accept {
+  background: #28a745;
+  color: white;
+}
+
+.btn-accept:hover {
+  background: #218838;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(40,167,69,0.3);
+}
+
+.btn-reject {
+  background: #dc3545;
+  color: white;
+}
+
+.btn-reject:hover {
+  background: #c82333;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(220,53,69,0.3);
+}
+
+.call-ended {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.end-card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  max-width: 400px;
+}
+
+.end-card h2 {
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.end-card p {
+  color: #666;
+  margin: 10px 0;
+}
+
+.btn-back {
+  background: #4a69bd;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: all 0.3s;
+  font-weight: 600;
+}
+
+.btn-back:hover {
+  background: #3d5a9e;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(74,105,189,0.3);
+}
+
+@media (max-width: 768px) {
+  .local-video {
+    width: 120px;
+    height: 100px;
+    bottom: 80px;
+    right: 10px;
+  }
+
+  .call-controls {
+    bottom: 20px;
+    gap: 15px;
+  }
+
+  .control-btn {
+    width: 50px;
+    height: 50px;
+    font-size: 1.2rem;
+  }
+
+  .incoming-card {
+    padding: 30px;
+    max-width: 90%;
+  }
+
+  .caller-avatar {
+    width: 80px;
+    height: 80px;
+  }
+}
